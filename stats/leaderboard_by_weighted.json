@@ -1,117 +1,117 @@
 [
   {
     "language": "Python",
-    "value": 0.7977283762957333,
+    "value": 0.8238224924525513,
     "color": "#3572A5"
   },
   {
     "language": "TypeScript",
-    "value": 0.7307692307692308,
+    "value": 0.7222222222222222,
     "color": "#2b7489"
   },
   {
     "language": "Shell",
-    "value": 0.3276217944657998,
+    "value": 0.33494486316070965,
     "color": "#89e051"
   },
   {
     "language": "Swift",
-    "value": 0.17757737860340939,
+    "value": 0.17615287717890796,
     "color": "#ffac45"
   },
   {
     "language": "Go",
-    "value": 0.1501873261326045,
+    "value": 0.1459138218591002,
     "color": "#00ADD8"
   },
   {
     "language": "Lua",
-    "value": 0.10285032909961658,
+    "value": 0.10071357696286444,
     "color": "#000080"
   },
   {
     "language": "PowerShell",
-    "value": 0.09918338148435052,
+    "value": 0.09562212792309695,
     "color": "#012456"
   },
   {
     "language": "Dockerfile",
-    "value": 0.0979589003054707,
+    "value": 0.09439764674421713,
     "color": "#384d54"
   },
   {
     "language": "Nix",
-    "value": 0.08599260114555574,
+    "value": 0.08385584900880359,
     "color": "#7e7eff"
   },
   {
     "language": "Elixir",
-    "value": 0.07602988773423887,
+    "value": 0.07460538630973744,
     "color": "#6e4a7e"
   },
   {
     "language": "C++",
-    "value": 0.074921521149908,
+    "value": 0.07349701972540656,
     "color": "#f34b7d"
   },
   {
     "language": "SQL",
-    "value": 0.06059517255603138,
+    "value": 0.05845842041927924,
     "color": "#e38c00"
   },
   {
     "language": "CMake",
-    "value": 0.058800674276638557,
+    "value": 0.05666392213988641,
     "color": "#DA3434"
   },
   {
     "language": "Makefile",
-    "value": 0.05838899525960138,
+    "value": 0.05625224312284924,
     "color": "#427819"
   },
   {
+    "language": "C",
+    "value": 0.04489060597743858,
+    "color": "#555555"
+  },
+  {
     "language": "Cuda",
-    "value": 0.04518765904857488,
+    "value": 0.044475408336324164,
     "color": "#888888"
   },
   {
     "language": "COBOL",
-    "value": 0.04233554357058062,
+    "value": 0.04091104214607919,
     "color": "#555555"
   },
   {
     "language": "Arduino",
-    "value": 0.041617744258823496,
+    "value": 0.04019324283432207,
     "color": "#bd79d1"
   },
   {
     "language": "Zig",
-    "value": 0.03520180391736538,
+    "value": 0.03448955320511467,
     "color": "#ec915c"
   },
   {
     "language": "Haskell",
-    "value": 0.02965997099571107,
+    "value": 0.028947720283460356,
     "color": "#5e5086"
   },
   {
-    "language": "C",
-    "value": 0.026440429965035706,
-    "color": "#555555"
-  },
-  {
     "language": "Rust",
-    "value": 0.025015387213753165,
+    "value": 0.02430313650150245,
     "color": "#dea584"
   },
   {
     "language": "Assembly",
-    "value": 0.02226030456127359,
+    "value": 0.021548053849022877,
     "color": "#6E4C13"
   },
   {
     "language": "Svelte",
-    "value": 0.019558001269952628,
+    "value": 0.018845750557701914,
     "color": "#ff3e00"
   }
 ]

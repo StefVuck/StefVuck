@@ -1,12 +1,12 @@
 [
   {
     "language": "Python",
-    "value": 26,
+    "value": 27,
     "color": "#3572A5"
   },
   {
     "language": "Shell",
-    "value": 16,
+    "value": 17,
     "color": "#89e051"
   },
   {
@@ -55,6 +55,11 @@
     "color": "#000080"
   },
   {
+    "language": "C",
+    "value": 2,
+    "color": "#555555"
+  },
+  {
     "language": "Elixir",
     "value": 2,
     "color": "#6e4a7e"
@@ -88,11 +93,6 @@
     "language": "Assembly",
     "value": 1,
     "color": "#6E4C13"
-  },
-  {
-    "language": "C",
-    "value": 1,
-    "color": "#555555"
   },
   {
     "language": "Haskell",
