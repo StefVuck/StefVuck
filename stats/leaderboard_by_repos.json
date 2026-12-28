@@ -11,7 +11,7 @@
   },
   {
     "language": "TypeScript",
-    "value": 12,
+    "value": 13,
     "color": "#2b7489"
   },
   {
@@ -30,6 +30,11 @@
     "color": "#012456"
   },
   {
+    "language": "Nix",
+    "value": 4,
+    "color": "#7e7eff"
+  },
+  {
     "language": "Makefile",
     "value": 3,
     "color": "#427819"
@@ -43,11 +48,6 @@
     "language": "SQL",
     "value": 3,
     "color": "#e38c00"
-  },
-  {
-    "language": "Nix",
-    "value": 3,
-    "color": "#7e7eff"
   },
   {
     "language": "Lua",
