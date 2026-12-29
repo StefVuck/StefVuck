@@ -1,8 +1,8 @@
 $ lang-stats --by-lines StefVuck
-23 languages tracked  ·  122.3K lines total
+23 languages tracked  ·  123.6K lines total
 ----------------------------------------------
-TypeScript  ████████████████████████   50.9K
-Python      ███████████████████░░░░░   30.7K
+TypeScript  ████████████████████████   52.2K
+Python      ██████████████████░░░░░░   30.7K
 Swift       ████████████░░░░░░░░░░░░   13.2K
 Lua         ███████░░░░░░░░░░░░░░░░░    4.3K
 Elixir      ██████░░░░░░░░░░░░░░░░░░    3.6K
